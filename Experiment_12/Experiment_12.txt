@@ -1,0 +1,27 @@
+INTRODUCTION TO WEB TECHNOLOGIES
+EXPERIMENT 12
+
+TITLE
+Student Profile Webpage Using Element, Class, ID and Combined Selectors
+
+AIM
+To create a student profile webpage demonstrating element, class, ID and combined CSS selectors along with specificity and inheritance.
+
+SOFTWARE / REQUIREMENTS
+A computer, a text editor (Notepad or VS Code) and a modern web browser.
+
+PROCEDURE
+1. Save the file as 12_student_profile_selectors.html.
+2. Open it in a browser.
+3. Observe how element, class, ID and combined selectors affect different parts of the profile.
+4. Change selector values to experiment with CSS specificity and inheritance.
+
+SOURCE CODE FILE
+12_profile_selectors.html
+
+RESULT
+The webpage was created according to the aim of the experiment. Open the HTML source file
+in a web browser to view the output.
+
+COURSE PLAN REFERENCE
+CHO IWT.pdf, Lab Plan, pages 4–5. This is entry 12 in the 24-entry lab plan.

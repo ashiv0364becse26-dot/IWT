@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Profile - CSS Selectors</title>
+  <style>
+    body { font-family: Arial, sans-serif; color: #333; margin: 30px; }
+    h1 { color: #24527a; }                 /* Element selector */
+    .highlight { background: #fff2bd; }   /* Class selector */
+    #student-name { color: #126b50; }      /* ID selector */
+    .profile p { line-height: 1.7; }       /* Combined selector */
+    .profile { border: 1px solid #bbb; padding: 20px; max-width: 550px; }
+  </style>
+</head>
+<body>
+  <div class="profile">
+    <h1>Student Profile</h1>
+    <h2 id="student-name">Student Name</h2>
+    <p class="highlight">Course: B.Tech Computer Science and Engineering</p>
+    <p>Interests: Web development, sports and technology.</p>
+    <p>This paragraph inherits the text color from the body element.</p>
+  </div>
+</body>
+</html>
