@@ -1,0 +1,28 @@
+INTRODUCTION TO WEB TECHNOLOGIES
+EXPERIMENT 5
+
+TITLE
+College Event Webpage With Multimedia
+
+AIM
+To create a college event webpage incorporating images, audio and video using suitable HTML5 elements and attributes.
+
+SOFTWARE / REQUIREMENTS
+A computer, a text editor (Notepad or VS Code) and a modern web browser.
+
+PROCEDURE
+1. Save the file as 05_college_event.html.
+2. Place your own event-poster.jpg, event-audio.mp3 and event-video.mp4 files beside the HTML file.
+3. Open the HTML file in a browser.
+4. Use the audio and video controls to test the media elements.
+Note: The media filenames are examples; add matching files or change the paths.
+
+SOURCE CODE FILE
+05_college_event.html
+
+RESULT
+The webpage was created according to the aim of the experiment. Open the HTML source file
+in a web browser to view the output.
+
+COURSE PLAN REFERENCE
+CHO IWT.pdf, Lab Plan, pages 4–5. This is entry 5 in the 24-entry lab plan.
