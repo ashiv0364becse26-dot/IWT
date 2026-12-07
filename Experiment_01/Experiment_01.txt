@@ -1,0 +1,28 @@
+INTRODUCTION TO WEB TECHNOLOGIES
+EXPERIMENT 1
+
+TITLE
+Client–Server Architecture and HTTP Requests/Responses
+
+AIM
+To understand the client–server architecture and observe how a browser requests a webpage and displays a response.
+
+SOFTWARE / REQUIREMENTS
+A computer, a text editor (Notepad or VS Code) and a modern web browser.
+
+PROCEDURE
+1. Save the program as 01_client_server.html.
+2. Open it in a browser.
+3. Press F12 and select the Network tab.
+4. Reload the page and select the document request to inspect its method, status and headers.
+5. Click the demo button to observe a simple client-side response.
+
+SOURCE CODE FILE
+01_client_server.html
+
+RESULT
+The webpage was created according to the aim of the experiment. Open the HTML source file
+in a web browser to view the output.
+
+COURSE PLAN REFERENCE
+CHO IWT.pdf, Lab Plan, pages 4–5. This is entry 1 in the 24-entry lab plan.
