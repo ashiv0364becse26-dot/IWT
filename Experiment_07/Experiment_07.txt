@@ -1,0 +1,28 @@
+INTRODUCTION TO WEB TECHNOLOGIES
+EXPERIMENT 7
+
+TITLE
+Registration Form With HTML5 Validation
+
+AIM
+To enhance a student registration form using HTML5 validation attributes such as required, pattern, min, max, minlength, maxlength and email.
+
+SOFTWARE / REQUIREMENTS
+A computer, a text editor (Notepad or VS Code) and a modern web browser.
+
+PROCEDURE
+1. Save the file as 07_form_validation.html.
+2. Open it in a browser.
+3. Try submitting the form with empty or incorrectly formatted values.
+4. Enter valid details and submit to view the success message.
+Note: Browser validation is demonstrated locally; no data is stored.
+
+SOURCE CODE FILE
+07_form_validation.html
+
+RESULT
+The webpage was created according to the aim of the experiment. Open the HTML source file
+in a web browser to view the output.
+
+COURSE PLAN REFERENCE
+CHO IWT.pdf, Lab Plan, pages 4–5. This is entry 7 in the 24-entry lab plan.

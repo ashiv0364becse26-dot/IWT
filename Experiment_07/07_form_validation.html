@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Validated Student Registration</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 600px; margin: 25px auto; padding: 0 16px; }
+    label { display: block; margin: 14px 0; }
+    input, select { display: block; width: 100%; padding: 8px; margin-top: 5px; box-sizing: border-box; }
+  </style>
+</head>
+<body>
+  <h1>Student Registration</h1>
+  <form id="form">
+    <label>Full Name
+      <input type="text" required minlength="3" maxlength="40" pattern="[A-Za-z ]+"
+             title="Enter letters and spaces only">
+    </label>
+    <label>Email
+      <input type="email" required>
+    </label>
+    <label>Mobile Number
+      <input type="tel" required pattern="[0-9]{10}" title="Enter a 10-digit number">
+    </label>
+    <label>Age
+      <input type="number" min="15" max="60" required>
+    </label>
+    <label>Date of Birth
+      <input type="date" required>
+    </label>
+    <label>Course
+      <select required>
+        <option value="">Choose a course</option>
+        <option>B.Tech</option><option>BCA</option><option>MCA</option>
+      </select>
+    </label>
+    <button type="submit">Validate and Submit</button>
+    <button type="reset">Clear</button>
+  </form>
+  <p id="result" aria-live="polite"></p>
+  <script>
+    document.getElementById("form").addEventListener("submit", function(event) {
+      event.preventDefault();
+      document.getElementById("result").textContent =
+        "All entered details passed the browser's validation checks.";
+    });
+  </script>
+</body>
+</html>
