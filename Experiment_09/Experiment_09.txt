@@ -1,0 +1,28 @@
+INTRODUCTION TO WEB TECHNOLOGIES
+EXPERIMENT 9
+
+TITLE
+College/Student Portal Interface Using UI and UX Principles
+
+AIM
+To create a well-organized college/student portal with navigation, menu, clearly structured content sections, buttons, forms and feedback messages.
+
+SOFTWARE / REQUIREMENTS
+A computer, a text editor (Notepad or VS Code) and a modern web browser.
+
+PROCEDURE
+1. Save the file as 09_student_portal.html.
+2. Open it in a browser.
+3. Explore the navigation, dashboard cards and quick-action buttons.
+4. Enter a message in the feedback form and submit it.
+5. Observe the clear labels, spacing and feedback.
+
+SOURCE CODE FILE
+09_student_portal.html
+
+RESULT
+The webpage was created according to the aim of the experiment. Open the HTML source file
+in a web browser to view the output.
+
+COURSE PLAN REFERENCE
+CHO IWT.pdf, Lab Plan, pages 4–5. This is entry 9 in the 24-entry lab plan.

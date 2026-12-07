@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Portal</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: Arial, sans-serif; color: #233044; background: #f4f6f9; }
+    header { background: #1f4265; color: white; padding: 22px; }
+    nav { background: white; padding: 14px 22px; display: flex; gap: 20px; flex-wrap: wrap; }
+    nav a { color: #1f4265; text-decoration: none; }
+    main { max-width: 1000px; margin: auto; padding: 24px; }
+    .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 16px; }
+    .card, form { background: white; border-radius: 8px; padding: 18px; box-shadow: 0 1px 5px #0001; }
+    button { padding: 10px 14px; background: #1f4265; color: white; border: 0; border-radius: 5px; cursor: pointer; }
+    label { display: block; margin: 12px 0; }
+    input, textarea { width: 100%; padding: 9px; margin-top: 5px; }
+  </style>
+</head>
+<body>
+  <header><h1>Student Portal</h1><p>Welcome to your learning dashboard</p></header>
+  <nav aria-label="Main navigation">
+    <a href="#dashboard">Dashboard</a><a href="#courses">Courses</a>
+    <a href="#notices">Notices</a><a href="#feedback">Feedback</a>
+  </nav>
+  <main>
+    <section id="dashboard">
+      <h2>Dashboard</h2>
+      <div class="cards">
+        <article class="card"><h3>My Courses</h3><p>View your enrolled courses.</p><button>View Courses</button></article>
+        <article class="card"><h3>Assignments</h3><p>Check pending assignments.</p><button>View Tasks</button></article>
+        <article class="card"><h3>Notices</h3><p>Read recent college updates.</p><button onclick="document.getElementById('notices').scrollIntoView()">Read Notices</button></article>
+      </div>
+    </section>
+    <section id="courses"><h2>Courses</h2><p>Introduction to Web Technologies</p></section>
+    <section id="notices"><h2>Notices</h2><p>Check this section regularly for updates.</p></section>
+    <section id="feedback">
+      <h2>Feedback</h2>
+      <form id="feedbackForm">
+        <label>Your message <textarea required rows="3"></textarea></label>
+        <button type="submit">Send Feedback</button>
+        <p id="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+  <script>
+    document.getElementById("feedbackForm").addEventListener("submit", function(e) {
+      e.preventDefault();
+      document.getElementById("status").textContent = "Thank you. Your demo feedback was recorded on this page only.";
+      this.reset();
+    });
+  </script>
+</body>
+</html>
