@@ -1,0 +1,27 @@
+INTRODUCTION TO WEB TECHNOLOGIES
+EXPERIMENT 4
+
+TITLE
+Course Information Webpage Using Lists and Tables
+
+AIM
+To create a course information webpage using ordered and unordered lists, nested lists, tables, hyperlinks and navigation links.
+
+SOFTWARE / REQUIREMENTS
+A computer, a text editor (Notepad or VS Code) and a modern web browser.
+
+PROCEDURE
+1. Save the file as 04_course_information.html.
+2. Open it in a browser.
+3. Check the nested course-topic list and timetable.
+4. Click the navigation links and the Back to Top link.
+
+SOURCE CODE FILE
+04_course_information.html
+
+RESULT
+The webpage was created according to the aim of the experiment. Open the HTML source file
+in a web browser to view the output.
+
+COURSE PLAN REFERENCE
+CHO IWT.pdf, Lab Plan, pages 4–5. This is entry 4 in the 24-entry lab plan.
