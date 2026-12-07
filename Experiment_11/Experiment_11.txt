@@ -1,0 +1,28 @@
+INTRODUCTION TO WEB TECHNOLOGIES
+EXPERIMENT 11
+
+TITLE
+Webpage Styled Using Inline, Internal and External CSS
+
+AIM
+To create a webpage and style it using inline, internal and external CSS, demonstrating selectors, colors, units and typography.
+
+SOFTWARE / REQUIREMENTS
+A computer, a text editor (Notepad or VS Code) and a modern web browser.
+
+PROCEDURE
+1. Save the file as 11_css_types.html.
+2. Open it in a browser.
+3. Inspect the heading, paragraph and card styles.
+4. The heading demonstrates inline CSS, the style block demonstrates internal CSS, and the linked file demonstrates external CSS.
+5. Keep 11_external.css in the same folder as the HTML file.
+
+SOURCE CODE FILE
+11_css_types.html
+
+RESULT
+The webpage was created according to the aim of the experiment. Open the HTML source file
+in a web browser to view the output.
+
+COURSE PLAN REFERENCE
+CHO IWT.pdf, Lab Plan, pages 4–5. This is entry 11 in the 24-entry lab plan.
