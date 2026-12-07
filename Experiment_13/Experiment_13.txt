@@ -1,0 +1,27 @@
+INTRODUCTION TO WEB TECHNOLOGIES
+EXPERIMENT 13
+
+TITLE
+Product/Service Card Layout Using CSS Box Model
+
+AIM
+To design a product/service card layout using margins, padding, borders, backgrounds, width, height and the CSS box-sizing property.
+
+SOFTWARE / REQUIREMENTS
+A computer, a text editor (Notepad or VS Code) and a modern web browser.
+
+PROCEDURE
+1. Save the file as 13_product_cards.html.
+2. Open it in a browser.
+3. Observe the spacing, border, padding and dimensions of each card.
+4. Inspect the cards using browser developer tools to view the CSS box model.
+
+SOURCE CODE FILE
+13_product_cards.html
+
+RESULT
+The webpage was created according to the aim of the experiment. Open the HTML source file
+in a web browser to view the output.
+
+COURSE PLAN REFERENCE
+CHO IWT.pdf, Lab Plan, pages 4–5. This is entry 13 in the 24-entry lab plan.
