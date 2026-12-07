@@ -1,0 +1,27 @@
+INTRODUCTION TO WEB TECHNOLOGIES
+EXPERIMENT 2
+
+TITLE
+Personal Profile Webpage Using Basic HTML5
+
+AIM
+To create a personal profile webpage using headings, paragraphs, text formatting, comments and hyperlinks.
+
+SOFTWARE / REQUIREMENTS
+A computer, a text editor (Notepad or VS Code) and a modern web browser.
+
+PROCEDURE
+1. Save the file as 02_personal_profile.html.
+2. Open it in a web browser.
+3. Observe the headings, paragraphs, formatted text and hyperlink.
+4. Edit the sample profile details as required.
+
+SOURCE CODE FILE
+02_personal_profile.html
+
+RESULT
+The webpage was created according to the aim of the experiment. Open the HTML source file
+in a web browser to view the output.
+
+COURSE PLAN REFERENCE
+CHO IWT.pdf, Lab Plan, pages 4–5. This is entry 2 in the 24-entry lab plan.
