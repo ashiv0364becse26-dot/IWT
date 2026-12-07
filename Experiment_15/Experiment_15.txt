@@ -1,0 +1,28 @@
+INTRODUCTION TO WEB TECHNOLOGIES
+EXPERIMENT 15
+
+TITLE
+Responsive News Portal Using Viewport Units, Relative Units and Media Queries
+
+AIM
+To create a responsive news portal for mobile phones, tablets and desktops using viewport units, relative units, breakpoints and media queries.
+
+SOFTWARE / REQUIREMENTS
+A computer, a text editor (Notepad or VS Code) and a modern web browser.
+
+PROCEDURE
+1. Save the file as 15_responsive_news_portal.html.
+2. Open it in a browser.
+3. Resize the browser or use the developer tools device toolbar.
+4. Observe the layout changes at the tablet and mobile breakpoints.
+5. Notice the use of rem, vw, percentages and media queries.
+
+SOURCE CODE FILE
+15_responsive_news_portal.html
+
+RESULT
+The webpage was created according to the aim of the experiment. Open the HTML source file
+in a web browser to view the output.
+
+COURSE PLAN REFERENCE
+CHO IWT.pdf, Lab Plan, pages 4–5. This is entry 15 in the 24-entry lab plan.
