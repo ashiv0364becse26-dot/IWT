@@ -1,0 +1,27 @@
+INTRODUCTION TO WEB TECHNOLOGIES
+EXPERIMENT 14
+
+TITLE
+Responsive Food Menu or Product Catalogue Using CSS Flexbox
+
+AIM
+To develop a responsive food menu or product catalogue using CSS Flexbox for alignment, spacing, direction, wrapping and sizing.
+
+SOFTWARE / REQUIREMENTS
+A computer, a text editor (Notepad or VS Code) and a modern web browser.
+
+PROCEDURE
+1. Save the file as 14_responsive_menu.html.
+2. Open it in a browser.
+3. Resize the browser window to see the cards wrap and adjust.
+4. Observe the use of display:flex, gap, flex-wrap and flexible card widths.
+
+SOURCE CODE FILE
+14_responsive_menu.html
+
+RESULT
+The webpage was created according to the aim of the experiment. Open the HTML source file
+in a web browser to view the output.
+
+COURSE PLAN REFERENCE
+CHO IWT.pdf, Lab Plan, pages 4–5. This is entry 14 in the 24-entry lab plan.

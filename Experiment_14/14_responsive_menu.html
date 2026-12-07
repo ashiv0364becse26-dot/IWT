@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Responsive Food Menu</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: Arial, sans-serif; background: #f7f7f7; }
+    header { text-align: center; background: #315b46; color: white; padding: 24px; }
+    .menu { display: flex; flex-wrap: wrap; justify-content: center; gap: 18px; padding: 24px; }
+    .item { flex: 1 1 220px; max-width: 300px; background: white; padding: 18px; border-radius: 9px; }
+    .item h2 { color: #315b46; }
+    .price { font-weight: bold; }
+  </style>
+</head>
+<body>
+  <header><h1>Campus Food Menu</h1><p>Choose from our menu</p></header>
+  <main class="menu">
+    <article class="item"><h2>Veg Sandwich</h2><p>Fresh vegetable sandwich.</p><p class="price">₹60</p></article>
+    <article class="item"><h2>Paneer Wrap</h2><p>Paneer with fresh salad in a wrap.</p><p class="price">₹90</p></article>
+    <article class="item"><h2>Fruit Bowl</h2><p>A mix of seasonal fruits.</p><p class="price">₹50</p></article>
+    <article class="item"><h2>Fresh Juice</h2><p>Refreshing seasonal fruit juice.</p><p class="price">₹40</p></article>
+  </main>
+</body>
+</html>
