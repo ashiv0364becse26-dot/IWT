@@ -1,0 +1,27 @@
+INTRODUCTION TO WEB TECHNOLOGIES
+EXPERIMENT 3
+
+TITLE
+Department Webpage Using Semantic HTML5 Elements
+
+AIM
+To build a department webpage using semantic elements such as header, nav, section, article, aside and footer.
+
+SOFTWARE / REQUIREMENTS
+A computer, a text editor (Notepad or VS Code) and a modern web browser.
+
+PROCEDURE
+1. Save the file as 03_department_page.html.
+2. Open it in a browser.
+3. Use the navigation links to move to the page sections.
+4. Identify the semantic elements used to organize the content.
+
+SOURCE CODE FILE
+03_department_page.html
+
+RESULT
+The webpage was created according to the aim of the experiment. Open the HTML source file
+in a web browser to view the output.
+
+COURSE PLAN REFERENCE
+CHO IWT.pdf, Lab Plan, pages 4–5. This is entry 3 in the 24-entry lab plan.
