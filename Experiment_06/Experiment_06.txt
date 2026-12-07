@@ -1,0 +1,28 @@
+INTRODUCTION TO WEB TECHNOLOGIES
+EXPERIMENT 6
+
+TITLE
+Online Student Registration Form
+
+AIM
+To create an HTML5 registration form using text fields, password fields, radio buttons, checkboxes, dropdown lists, text areas and buttons.
+
+SOFTWARE / REQUIREMENTS
+A computer, a text editor (Notepad or VS Code) and a modern web browser.
+
+PROCEDURE
+1. Save the file as 06_student_registration.html.
+2. Open it in a browser.
+3. Enter sample information and try the radio buttons, checkboxes and dropdown.
+4. Click Submit to see the demonstration message, or Reset to clear the form.
+Note: This demonstration does not send or store data on a server.
+
+SOURCE CODE FILE
+06_student_registration.html
+
+RESULT
+The webpage was created according to the aim of the experiment. Open the HTML source file
+in a web browser to view the output.
+
+COURSE PLAN REFERENCE
+CHO IWT.pdf, Lab Plan, pages 4–5. This is entry 6 in the 24-entry lab plan.
