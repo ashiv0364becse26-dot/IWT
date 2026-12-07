@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Accessible Student Information Page</title>
+  <style>
+    body { font-family: Arial, sans-serif; line-height: 1.7; margin: 24px; color: #222; }
+    a { color: #0645ad; }
+    a:focus, button:focus, input:focus { outline: 3px solid #e39b00; outline-offset: 2px; }
+    .skip-link { position: absolute; left: -9999px; }
+    .skip-link:focus { position: static; }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header>
+    <h1>Student Information</h1>
+    <p>Important information for college students.</p>
+  </header>
+  <nav aria-label="Main navigation">
+    <a href="#services">Student Services</a> |
+    <a href="#contact">Contact</a>
+  </nav>
+  <main id="main">
+    <section id="services">
+      <h2>Student Services</h2>
+      <p>Students can use the library, laboratory and academic support services.</p>
+      <img src="campus.jpg" alt="College campus building" width="320">
+    </section>
+    <section id="contact">
+      <h2>Contact Us</h2>
+      <form>
+        <label for="student-email">Email address</label>
+        <input id="student-email" name="email" type="email" required>
+        <button type="submit">Submit</button>
+      </form>
+    </section>
+  </main>
+  <footer><p>&copy; 2026 Student Information</p></footer>
+</body>
+</html>

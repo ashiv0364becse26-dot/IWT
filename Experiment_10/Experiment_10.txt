@@ -1,0 +1,28 @@
+INTRODUCTION TO WEB TECHNOLOGIES
+EXPERIMENT 10
+
+TITLE
+Accessible College/Student Webpage
+
+AIM
+To improve a college/student webpage using semantic HTML, meaningful labels, alternative text, keyboard-friendly navigation and accessibility features.
+
+SOFTWARE / REQUIREMENTS
+A computer, a text editor (Notepad or VS Code) and a modern web browser.
+
+PROCEDURE
+1. Save the file as 10_accessible_webpage.html.
+2. Open it in a browser.
+3. Use the Tab key to move through links and form controls.
+4. Check the image alternative text and form labels.
+5. Notice the semantic landmarks and visible focus outline.
+
+SOURCE CODE FILE
+10_accessible_page.html
+
+RESULT
+The webpage was created according to the aim of the experiment. Open the HTML source file
+in a web browser to view the output.
+
+COURSE PLAN REFERENCE
+CHO IWT.pdf, Lab Plan, pages 4–5. This is entry 10 in the 24-entry lab plan.
